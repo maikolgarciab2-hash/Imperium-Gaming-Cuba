@@ -3,6 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#001a6e">
+<meta name="description" content="Recargas de diamantes, pases y membresias de Free Fire con entrega rapida en Cuba.">
+<meta property="og:title" content="IMPERIUM GAMING | Recargas Free Fire">
+<meta property="og:description" content="Recargas seguras por WhatsApp con entrega rapida en CUP.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="banner.svg">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <title>IMPERIUM GAMING 👑 | Recargas Free Fire</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
@@ -66,12 +73,30 @@ body{background:#eef2ff;color:#111;padding-bottom:95px}
 .aFoto img{width:60px;height:60px;border-radius:10px;object-fit:cover}
 .aSec{display:none}.aSec.act{display:block}
 .aItem{background:#f5f5f5;padding:10px;border-radius:12px;margin:8px 0}
+html{scroll-behavior:smooth}
+button,a,input,textarea,select{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #FFD700;outline-offset:2px}
+.banner,.folder,.perfilHero,.perfilCard,.live,.reviewBox,.opi,.duda,.detail,.ord{transition:box-shadow .2s ease,transform .2s ease}
+.folder:active,.file:active,.duda:active{transform:scale(.99)}
+@media (min-width:800px){
+body{max-width:900px;margin:0 auto;background:#e8edfb}
+.top{top:10px}.bottom{left:calc(50% - 440px);right:calc(50% - 440px)}
+.banner{height:240px}.folder{height:260px}
+}
+@media (max-width:480px){
+body{padding-bottom:82px}.top{margin:7px;padding:8px 10px}.top img{width:42px;height:42px}
+.top b{font-size:15px}.top .tag{padding:6px 8px;font-size:10px}
+.banner{height:190px;margin:8px}.banner h2{font-size:21px}.banner h2 span{font-size:28px}
+.tabs{gap:14px}.search{margin:8px}.folder{margin:8px;height:195px}.folder h2{font-size:24px}
+.live,.reviewBox,.opi,.duda,.detail,.perfilCard{margin:8px}.file{margin:8px}
+.bottom{left:6px;right:6px;bottom:6px}.statRow{gap:6px}
+}
 </style>
 </head>
 <body>
 
 <div class="top">
-<img id="imgLogo" src="logo.jpg" alt="Logo">
+<img id="imgLogo" src="logo.svg" alt="Logo">
 <b id="txtNombreTop">IMPERIUM<br><span>GAMING</span></b>
 <div class="tag" id="txtTagTop">⚡ Menos de 3 min</div>
 <a class="iconbtn" id="btnWppTop" href="https://wa.me/5359730773" target="_blank" rel="noopener">💬</a>
@@ -79,11 +104,11 @@ body{background:#eef2ff;color:#111;padding-bottom:95px}
 </div>
 
 <div id="p-inicio" class="page act">
-<div class="banner"><img id="imgBanner" src="banner.jpg" alt=""><div class="txt"><h2 id="txtBannerTitulo"></h2><p id="txtBannerSub" style="font-size:13px;margin-top:6px"></p><button onclick="ir('p-perfil')">Ver mi tienda →</button></div></div>
+<div class="banner"><img id="imgBanner" src="banner.svg" alt=""><div class="txt"><h2 id="txtBannerTitulo"></h2><p id="txtBannerSub" style="font-size:13px;margin-top:6px"></p><button onclick="ir('p-perfil')">Ver mi tienda →</button></div></div>
 <div class="tabs"><div class="act">🎮 Juegos</div><div onclick="alert('Gift Cards: próximamente')">🎁 Gift Cards</div><div onclick="alert('Servicios: próximamente')">🛠️ Servicios</div></div>
 <div class="search">🔍 <input id="buscHome" placeholder="Buscar un juego - Ej: Free Fire" oninput="renderJuegos()"><span style="background:#DCE8FF;padding:6px 10px;border-radius:15px">🎮 Juegos</span></div>
 <div id="listaJuegos"></div>
-<div class="live"><div style="display:flex;justify-content:space-between"><span class="pill lightgreen">● EN VIVO</span><span class="pill lightgreen" id="txtHoy"></span></div><h3 style="margin-top:10px"><span style="font-size:34px;color:#0A2AFF" id="totalLive"></span> <span style="font-size:16px;font-weight:normal">recargas entregadas</span></h3><div style="display:flex;gap:10px;align-items:center;background:#F5F7FF;padding:10px;border-radius:14px;margin-top:10px"><img id="imgLive" src="diamantes.jpg" alt=""><div><b>110 Diamantes</b><br><small>Free Fire · hace 1 h</small></div><span class="pill green" style="margin-left:auto">✓ Entregada</span></div><p style="margin-top:10px;color:#666;font-size:13px">⚡ Llega en ~3 min &nbsp; 🛡️ Pago seguro por WhatsApp &nbsp; 🕒 24 horas</p></div>
+<div class="live"><div style="display:flex;justify-content:space-between"><span class="pill lightgreen">● EN VIVO</span><span class="pill lightgreen" id="txtHoy"></span></div><h3 style="margin-top:10px"><span style="font-size:34px;color:#0A2AFF" id="totalLive"></span> <span style="font-size:16px;font-weight:normal">recargas entregadas</span></h3><div style="display:flex;gap:10px;align-items:center;background:#F5F7FF;padding:10px;border-radius:14px;margin-top:10px"><img id="imgLive" src="diamantes.svg" alt=""><div><b>110 Diamantes</b><br><small>Free Fire · hace 1 h</small></div><span class="pill green" style="margin-left:auto">✓ Entregada</span></div><p style="margin-top:10px;color:#666;font-size:13px">⚡ Llega en ~3 min &nbsp; 🛡️ Pago seguro por WhatsApp &nbsp; 🕒 24 horas</p></div>
 <div class="reviewBox"><h3>Lo que dicen nuestros clientes...</h3><div style="display:flex;gap:15px;margin-top:12px;align-items:center"><div><div style="font-size:42px;font-weight:900" id="txtCalif"></div><div>⭐⭐⭐⭐⭐</div><small id="txtRefs"></small></div><div style="flex:1"><div class="bar">5★ <div class="fill" style="width:85%;flex:1"></div> 85%</div><div class="bar">4★ <div class="fill" style="width:9%;flex:1"></div> 9%</div><div class="bar">3★ <div class="fill" style="width:4%;flex:1"></div> 4%</div><div class="bar">2★ <div class="fill" style="width:1%;flex:1"></div> 1%</div><div class="bar">1★ <div class="fill" style="width:1%;flex:1"></div> 1%</div></div></div></div>
 <div id="listaOpiniones"></div>
 <div class="duda" onclick="abrirWpp('Hola, tengo una duda')"><div style="background:#0A2AFF;color:#fff;width:45px;height:45px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0">?</div><div><b>¿Tienes una duda?</b><br><small>Toca aquí, te respondemos por WhatsApp mismo.</small></div><span style="margin-left:auto">›</span></div>
@@ -93,15 +118,15 @@ body{background:#eef2ff;color:#111;padding-bottom:95px}
 <div id="p-carpeta" class="page">
 <div style="padding:12px"><button class="back" onclick="ir('p-inicio')">← Volver</button></div>
 <div style="padding:0 12px"><h2 id="txtTituloCarpeta"></h2><p style="color:#666"><span id="txtCountCarpeta2">0</span> ofertas dentro · Toca una para abrirla</p></div>
-<img id="imgCarpeta2" src="freefire.jpg" alt="" style="width:calc(100% - 24px);margin:12px;height:140px;object-fit:cover;border-radius:16px">
+<img id="imgCarpeta2" src="freefire.svg" alt="" style="width:calc(100% - 24px);margin:12px;height:140px;object-fit:cover;border-radius:16px">
 <div style="margin:0 12px;background:#fff;border-radius:16px;padding:12px"><input id="buscCarpeta" placeholder="🔍 Buscar dentro..." oninput="renderCarpeta()" style="border:none;outline:none;width:100%;font-size:15px"></div>
 <div class="chips" id="chips"></div>
 <div id="listaCarpeta"></div>
-<div class="detail"><b>¿Cómo funciona?</b><p style="font-size:14px;color:#555;margin-top:6px">Tocas la oferta, pones tu ID, tocas PEDIR POR WHATSAPP y te recargamos en menos de 3 minutos. Pago en CUP por WhatsApp. Nunca pedimos contraseña.</p><img src="booyah.jpg" alt="" style="width:100%;height:140px;object-fit:cover;border-radius:14px;margin-top:10px"></div>
+<div class="detail"><b>¿Cómo funciona?</b><p style="font-size:14px;color:#555;margin-top:6px">Tocas la oferta, pones tu ID, tocas PEDIR POR WHATSAPP y te recargamos en menos de 3 minutos. Pago en CUP por WhatsApp. Nunca pedimos contraseña.</p><img src="booyah.svg" alt="" style="width:100%;height:140px;object-fit:cover;border-radius:14px;margin-top:10px"></div>
 </div>
 
 <div id="p-detalle" class="page">
-<div class="detail"><button class="back" onclick="ir('p-carpeta')">← Volver</button><img id="dFoto" class="foto-detalle" src="diamantes.jpg" alt=""><h2 id="dNombre" style="margin-top:5px"></h2><p id="dDesc"></p><p id="dDescLarga" style="font-size:14px;color:#555;margin-top:6px"></p><h3 id="dPrecio" style="color:#0A2AFF;margin:10px 0"></h3><p id="dPrecioViejo" style="color:#888;text-decoration:line-through;display:none"></p><p style="font-size:13px;color:#0a8a3a;font-weight:bold">✅ Disponible - Entrega en menos de 3 min</p><label><b id="dLabelId">Tu ID:</b></label><input id="dId" inputmode="numeric" placeholder="Ej: 917086..."><p style="font-size:12px;color:#888">Solo tu ID. Nunca tu contraseña. <a href="#" onclick="alert('Entra al juego > Toca tu foto de perfil > Ahí sale tu ID');return false;">¿Dónde está mi ID?</a></p><button class="btn-green" onclick="comprar()">📲 PEDIR POR WHATSAPP</button><button class="btn-blue" onclick="compartir()" style="background:#fff;color:#111;border:1px solid #ddd">↗ COMPARTIR ESTA OFERTA</button></div>
+<div class="detail"><button class="back" onclick="ir('p-carpeta')">← Volver</button><img id="dFoto" class="foto-detalle" src="diamantes.svg" alt=""><h2 id="dNombre" style="margin-top:5px"></h2><p id="dDesc"></p><p id="dDescLarga" style="font-size:14px;color:#555;margin-top:6px"></p><h3 id="dPrecio" style="color:#0A2AFF;margin:10px 0"></h3><p id="dPrecioViejo" style="color:#888;text-decoration:line-through;display:none"></p><p style="font-size:13px;color:#0a8a3a;font-weight:bold">✅ Disponible - Entrega en menos de 3 min</p><label><b id="dLabelId">Tu ID:</b></label><input id="dId" inputmode="numeric" placeholder="Ej: 917086..."><p style="font-size:12px;color:#888">Solo tu ID. Nunca tu contraseña. <a href="#" onclick="alert('Entra al juego > Toca tu foto de perfil > Ahí sale tu ID');return false;">¿Dónde está mi ID?</a></p><button class="btn-green" onclick="comprar()">📲 PEDIR POR WHATSAPP</button><button class="btn-blue" onclick="compartir()" style="background:#fff;color:#111;border:1px solid #ddd">↗ COMPARTIR ESTA OFERTA</button></div>
 </div>
 
 <div id="p-ordenes" class="page">
@@ -111,8 +136,8 @@ body{background:#eef2ff;color:#111;padding-bottom:95px}
 </div>
 
 <div id="p-perfil" class="page">
-<div class="perfilHero"><img id="imgPerfil" src="logo.jpg" alt="" onclick="tapAdmin()"><h1 id="txtNombrePerfil"></h1><p id="txtSubPerfil"></p><div class="badge">✅ TIENDA VERIFICADA • <span id="txtClientesPerfil"></span></div><p style="margin-top:12px;font-size:14px" id="txtUbicPerfil"></p></div>
-<div class="perfilCard"><h3 style="color:#0A2AFF">⭐ ¿POR QUÉ COMPRAR AQUÍ?</h3><p id="txtPorque" style="margin-top:8px;line-height:1.7"></p><div class="statRow"><div><b id="statRecargas"></b><br><small>Recargas</small></div><div><b id="statCalif"></b><br><small>Calificación</small></div><div><b>3 min</b><br><small>Entrega</small></div></div><img src="freefire.jpg" alt=""></div>
+<div class="perfilHero"><img id="imgPerfil" src="logo.svg" alt="" onclick="tapAdmin()"><h1 id="txtNombrePerfil"></h1><p id="txtSubPerfil"></p><div class="badge">✅ TIENDA VERIFICADA • <span id="txtClientesPerfil"></span></div><p style="margin-top:12px;font-size:14px" id="txtUbicPerfil"></p></div>
+<div class="perfilCard"><h3 style="color:#0A2AFF">⭐ ¿POR QUÉ COMPRAR AQUÍ?</h3><p id="txtPorque" style="margin-top:8px;line-height:1.7"></p><div class="statRow"><div><b id="statRecargas"></b><br><small>Recargas</small></div><div><b id="statCalif"></b><br><small>Calificación</small></div><div><b>3 min</b><br><small>Entrega</small></div></div><img src="freefire.svg" alt=""></div>
 <div class="perfilCard"><h3 style="color:#0A2AFF">📲 CONTACTO DIRECTO</h3><p style="margin-top:8px">WhatsApp: <b id="txtWpp"></b><br><span id="txtUbic2"></span></p><a id="btnWppPerfil" href="#" target="_blank" rel="noopener" style="display:block;background:#25D366;color:#fff;text-align:center;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px">💬 ESCRÍBEME AHORA</a></div>
 <div class="perfilCard"><h3 style="color:#0A2AFF">🎮 TU ID PARA RECARGAR</h3><input id="inputId" inputmode="numeric" placeholder="Tu ID de juego" style="width:100%;padding:12px;margin-top:8px;border-radius:10px;border:1px solid #ddd"><button class="btn-blue" onclick="guardarId()">GUARDAR MI ID</button><p id="idGuardado" style="text-align:center;margin-top:8px;color:#0a8a3a;font-weight:bold"></p></div>
 <div class="perfilCard"><h3 style="color:#0A2AFF">📜 Términos</h3><p id="txtTerminos" style="font-size:13px;color:#666;margin-top:6px"></p></div>
@@ -140,7 +165,7 @@ body{background:#eef2ff;color:#111;padding-bottom:95px}
 </div>
 <div class="aBox">
 
-<div id="a-fotos" class="aSec act"><div class="aCard"><h3>📸 Fotos de la web</h3><p style="font-size:13px;color:#666">Se comprimen y se guardan en este dispositivo. Para que los clientes las vean, sube los archivos con el mismo nombre (logo.jpg, banner.jpg...) junto al index.html.</p><div id="adminFotos"></div></div></div>
+<div id="a-fotos" class="aSec act"><div class="aCard"><h3>📸 Fotos de la web</h3><p style="font-size:13px;color:#666">Se comprimen y se guardan en este dispositivo. Para que los clientes las vean, sube los archivos con el mismo nombre (logo.svg, banner.svg...) junto al index.html.</p><div id="adminFotos"></div></div></div>
 
 <div id="a-productos" class="aSec">
 <div class="aCard"><h3>💎 Productos</h3><div id="adminLista"></div></div>
@@ -150,7 +175,7 @@ body{background:#eef2ff;color:#111;padding-bottom:95px}
 <input id="nDesc" placeholder="Descripción corta">
 <select id="nJuego"></select>
 <select id="nCat"><option>Diamantes</option><option>Pase</option><option>Membresía</option></select>
-<input id="nFoto" placeholder="Foto - diamantes.jpg / booyah.jpg / semanal.jpg / mensual.jpg">
+<input id="nFoto" placeholder="Foto - diamantes.svg / booyah.svg / semanal.svg / mensual.svg">
 <input id="nTag" placeholder="Etiqueta - 🔥 TOP / 👑 ÉLITE / vacío">
 <button class="b" style="background:#25D366;color:#fff;width:100%" onclick="agregarProducto()">AGREGAR PRODUCTO</button>
 <button class="b" style="background:#eee;width:100%" onclick="restaurarPrecios()">RESTAURAR PRODUCTOS ORIGINALES</button>
@@ -222,20 +247,20 @@ document.addEventListener("error",e=>{const t=e.target;if(t.tagName==="IMG"&&t.s
 
 const DEF={
 productos:[
-{n:"110 Diamantes",p:1200,d:"Diamantes Free Fire",dl:"Paquete de 110 diamantes oficiales. Entrega por ID en menos de 3 min.",cat:"Diamantes",foto:"diamantes.jpg",tag:"🔥 TOP",viejo:0,juego:"FREE FIRE"},
-{n:"341 Diamantes",p:3600,d:"Diamantes Free Fire",dl:"Paquete de 341 diamantes. Ideal para eventos y ruletas.",cat:"Diamantes",foto:"diamantes.jpg",tag:"🔥 TOP",viejo:0,juego:"FREE FIRE"},
-{n:"572 Diamantes",p:5900,d:"Diamantes Free Fire",dl:"Paquete de 572 diamantes. El favorito para skins grandes.",cat:"Diamantes",foto:"diamantes.jpg",tag:"🔥 TOP",viejo:0,juego:"FREE FIRE"},
-{n:"1,166 Diamantes",p:11250,d:"Diamantes Free Fire",dl:"Paquete de 1,166 diamantes.",cat:"Diamantes",foto:"diamantes.jpg",tag:"",viejo:0,juego:"FREE FIRE"},
-{n:"2,398 Diamantes",p:22200,d:"Diamantes Free Fire",dl:"Pack Pro de 2,398 diamantes.",cat:"Diamantes",foto:"diamantes.jpg",tag:"",viejo:0,juego:"FREE FIRE"},
-{n:"6,160 Diamantes",p:56500,d:"Diamantes Free Fire",dl:"Pack Élite de 6,160 diamantes.",cat:"Diamantes",foto:"diamantes.jpg",tag:"👑 ÉLITE",viejo:0,juego:"FREE FIRE"},
-{n:"Booyah Pass",p:3950,d:"Pase de temporada - 100+ recompensas",dl:"Booyah Pass completo de la temporada.",cat:"Pase",foto:"booyah.jpg",tag:"🔥 TOP",viejo:4500,juego:"FREE FIRE"},
-{n:"Membresía Semanal",p:2550,d:"450 💎 + beneficios",dl:"450 diamantes + beneficios por 7 días.",cat:"Membresía",foto:"semanal.jpg",tag:"",viejo:0,juego:"FREE FIRE"},
-{n:"Membresía Mensual",p:11250,d:"2,600 💎 + beneficios",dl:"2,600 diamantes + beneficios por 30 días.",cat:"Membresía",foto:"mensual.jpg",tag:"",viejo:0,juego:"FREE FIRE"}],
+{n:"110 Diamantes",p:1200,d:"Diamantes Free Fire",dl:"Paquete de 110 diamantes oficiales. Entrega por ID en menos de 3 min.",cat:"Diamantes",foto:"diamantes.svg",tag:"🔥 TOP",viejo:0,juego:"FREE FIRE"},
+{n:"341 Diamantes",p:3600,d:"Diamantes Free Fire",dl:"Paquete de 341 diamantes. Ideal para eventos y ruletas.",cat:"Diamantes",foto:"diamantes.svg",tag:"🔥 TOP",viejo:0,juego:"FREE FIRE"},
+{n:"572 Diamantes",p:5900,d:"Diamantes Free Fire",dl:"Paquete de 572 diamantes. El favorito para skins grandes.",cat:"Diamantes",foto:"diamantes.svg",tag:"🔥 TOP",viejo:0,juego:"FREE FIRE"},
+{n:"1,166 Diamantes",p:11250,d:"Diamantes Free Fire",dl:"Paquete de 1,166 diamantes.",cat:"Diamantes",foto:"diamantes.svg",tag:"",viejo:0,juego:"FREE FIRE"},
+{n:"2,398 Diamantes",p:22200,d:"Diamantes Free Fire",dl:"Pack Pro de 2,398 diamantes.",cat:"Diamantes",foto:"diamantes.svg",tag:"",viejo:0,juego:"FREE FIRE"},
+{n:"6,160 Diamantes",p:56500,d:"Diamantes Free Fire",dl:"Pack Élite de 6,160 diamantes.",cat:"Diamantes",foto:"diamantes.svg",tag:"👑 ÉLITE",viejo:0,juego:"FREE FIRE"},
+{n:"Booyah Pass",p:3950,d:"Pase de temporada - 100+ recompensas",dl:"Booyah Pass completo de la temporada.",cat:"Pase",foto:"booyah.svg",tag:"🔥 TOP",viejo:4500,juego:"FREE FIRE"},
+{n:"Membresía Semanal",p:2550,d:"450 💎 + beneficios",dl:"450 diamantes + beneficios por 7 días.",cat:"Membresía",foto:"semanal.svg",tag:"",viejo:0,juego:"FREE FIRE"},
+{n:"Membresía Mensual",p:11250,d:"2,600 💎 + beneficios",dl:"2,600 diamantes + beneficios por 30 días.",cat:"Membresía",foto:"mensual.svg",tag:"",viejo:0,juego:"FREE FIRE"}],
 opiniones:[
 {n:"Yan Alejandro",t:"La mejor tienda para recargar Free Fire en Cuba, serio y rápido",e:5},
 {n:"María - Abreus",t:"Pensé que era mentira, pero me llegó al momento con comprobante",e:5},
 {n:"Yosvany - Cruces",t:"El mejor de la zona, siempre le compro el Booyah",e:5}],
-juegos:[{nombre:"FREE FIRE",foto:"freefire.jpg",desc:"Diamantes • Booyah Pass • Membresías"}],
+juegos:[{nombre:"FREE FIRE",foto:"freefire.svg",desc:"Diamantes • Booyah Pass • Membresías"}],
 fotos:{},
 config:{bannerTitulo:"Recibe un\n3% extra\nen tu primer pedido.",bannerSub:"Pide por WhatsApp y te damos 3% extra",tagTop:"⚡ Menos de 3 min",hoy:"+308 hoy",total:"512",calif:"4,8",refs:"502 referencias",clientes:"+500 CLIENTES",nombre:"IMPERIUM GAMING",sub:"Tienda Oficial de Recargas Free Fire en Cuba 🇨🇺",ubic:"Abreus, Cienfuegos • 8 AM - 11 PM",wpp:"5359730773",sobre:"Tienda cubana de recargas Free Fire en Abreus, Cienfuegos. Recargas por ID en menos de 3 minutos, pago por WhatsApp en CUP, 100% seguro. Nunca pedimos contraseña.",porque:"⚡ Recargas en menos de 3 minutos\n💰 Pago por WhatsApp en CUP\n🛡️ 100% Seguro - Con comprobante\n🔒 Nunca pedimos contraseña, solo ID\n🏆 Revendedor oficial de tienda de recargas",terminos:"Recargas digitales por ID. Sin reembolso después de recargar. Precios en CUP."}
 };
@@ -262,8 +287,8 @@ function abrirWpp(msg){window.open("https://wa.me/"+wpp()+(msg?"?text="+encodeUR
 function lines(s){return esc(s).replace(/\n/g,"<br>");}
 
 function aplicarTodo(){
-$("imgLogo").src=foto("logo","logo.jpg");$("imgPerfil").src=foto("logo","logo.jpg");
-$("imgBanner").src=foto("banner","banner.jpg");$("imgLive").src=foto("diamantes","diamantes.jpg");
+$("imgLogo").src=foto("logo","logo.svg");$("imgPerfil").src=foto("logo","logo.svg");
+$("imgBanner").src=foto("banner","banner.svg");$("imgLive").src=foto("diamantes","diamantes.svg");
 $("txtBannerTitulo").innerHTML=String(cfg("bannerTitulo")).split("\n").map((l,i)=>i===1?`<span>${esc(l)}</span>`:esc(l)).join("<br>");
 $("txtBannerSub").textContent=cfg("bannerSub");
 $("txtTagTop").textContent=cfg("tagTop");$("txtHoy").textContent=cfg("hoy");
@@ -280,7 +305,7 @@ $("statRecargas").textContent=cfg("total");$("statCalif").textContent=cfg("calif
 renderOpiniones();renderJuegos();
 }
 function renderOpiniones(){
-$("listaOpiniones").innerHTML=S.opiniones.map(o=>`<div class="opi"><div>${"⭐".repeat(Math.min(5,Math.max(1,o.e|0)))}</div><p style="margin:8px 0">${esc(o.t)}</p><div style="display:flex;gap:8px;align-items:center"><img src="${esc(foto("logo","logo.jpg"))}" alt=""><b>${esc(o.n)}</b><span style="color:#0a8a3a;font-size:12px">✓ Cliente verificado</span></div></div>`).join("");
+$("listaOpiniones").innerHTML=S.opiniones.map(o=>`<div class="opi"><div>${"⭐".repeat(Math.min(5,Math.max(1,o.e|0)))}</div><p style="margin:8px 0">${esc(o.t)}</p><div style="display:flex;gap:8px;align-items:center"><img src="${esc(foto("logo","logo.svg"))}" alt=""><b>${esc(o.n)}</b><span style="color:#0a8a3a;font-size:12px">✓ Cliente verificado</span></div></div>`).join("");
 const a=$("adminOpiniones");if(a)a.innerHTML=S.opiniones.map((o,i)=>`<div class="aItem" style="display:flex;gap:8px;align-items:center"><span style="flex:1">${esc(o.n)} - ${esc(o.t)}</span><button onclick="borrarOpinion(${i})" style="background:#ff4444;color:#fff;border:none;padding:6px 10px;border-radius:8px">Borrar</button></div>`).join("");
 }
 function renderJuegos(){
@@ -369,7 +394,7 @@ if($("passAdmin").value!==(ls("imp_pass")||"imperium123")){alert("Contraseña in
 $("adminLogin").style.display="none";$("adminMain").style.display="block";
 cargarAdminProductos();renderAdminFotos();renderOpiniones();renderOrdenes();
 }
-const FOTOS=[["logo","Logo / Foto de perfil","logo.jpg"],["freefire","Carpeta Free Fire","freefire.jpg"],["banner","Banner principal","banner.jpg"],["diamantes","Diamantes","diamantes.jpg"],["booyah","Booyah Pass","booyah.jpg"],["semanal","Membresía SEMANAL","semanal.jpg"],["mensual","Membresía MENSUAL","mensual.jpg"]];
+const FOTOS=[["logo","Logo / Foto de perfil","logo.svg"],["freefire","Carpeta Free Fire","freefire.svg"],["banner","Banner principal","banner.svg"],["diamantes","Diamantes","diamantes.svg"],["booyah","Booyah Pass","booyah.svg"],["semanal","Membresía SEMANAL","semanal.svg"],["mensual","Membresía MENSUAL","mensual.svg"]];
 function renderAdminFotos(){
 $("adminFotos").innerHTML=FOTOS.map(([k,l,f])=>`<div class="aFoto"><img src="${esc(foto(k,f))}" alt=""><div style="flex:1"><b>${l}</b><input type="file" accept="image/*" onchange="subirFoto(event,'${k}')"></div></div>`).join("");
 }
@@ -402,7 +427,7 @@ function refrescar(){saveAll();aplicarTodo();renderCarpeta();cargarAdminProducto
 function guardarProdAdmin(i){
 const p=S.productos[i],pr=parseInt($("ap"+i).value);
 if(!(pr>0)){alert("Precio no válido");return;}
-Object.assign(p,{n:$("an"+i).value.trim()||p.n,p:pr,d:$("ad"+i).value,foto:$("af"+i).value.trim()||"diamantes.jpg",tag:$("at"+i).value,juego:$("aj"+i).value,cat:$("ac"+i).value});
+Object.assign(p,{n:$("an"+i).value.trim()||p.n,p:pr,d:$("ad"+i).value,foto:$("af"+i).value.trim()||"diamantes.svg",tag:$("at"+i).value,juego:$("aj"+i).value,cat:$("ac"+i).value});
 refrescar();alert("Producto guardado ✅");
 }
 function borrarProd(i){if(confirm("¿Borrar "+S.productos[i].n+"?")){S.productos.splice(i,1);refrescar();}}
@@ -410,7 +435,7 @@ function agregarProducto(){
 const n=$("nNombre").value.trim(),p=parseInt($("nPrecio").value);
 if(!n||!(p>0)){alert("Pon nombre y precio válidos");return;}
 if(!S.juegos.length){alert("Primero crea un juego");return;}
-S.productos.push({n,p,d:$("nDesc").value||"Nuevo producto",dl:"",cat:$("nCat").value,foto:$("nFoto").value.trim()||"diamantes.jpg",tag:$("nTag").value,viejo:0,juego:$("nJuego").value});
+S.productos.push({n,p,d:$("nDesc").value||"Nuevo producto",dl:"",cat:$("nCat").value,foto:$("nFoto").value.trim()||"diamantes.svg",tag:$("nTag").value,viejo:0,juego:$("nJuego").value});
 refrescar();["nNombre","nPrecio","nDesc","nFoto","nTag"].forEach(k=>$(k).value="");alert("Producto agregado ✅");
 }
 function restaurarPrecios(){if(confirm("¿Restaurar productos y juegos originales?")){S.productos=clone(DEF.productos);S.juegos=clone(DEF.juegos);refrescar();}}
@@ -494,7 +519,7 @@ const precio=nums[nums.length-1];
 if(!precio||precio<10)return "¿A qué precio lo pongo? Ej: Agrega 500 Diamantes 5000";
 let dest=juego;
 const mj=o.match(/(?:al|en el)\s+juego\s+(.+)$/i);
-if(!dest&&mj){const nn=mj[1].trim().toUpperCase();dest={nombre:nn,foto:"freefire.jpg",desc:"Nuevo juego"};S.juegos.push(dest);}
+if(!dest&&mj){const nn=mj[1].trim().toUpperCase();dest={nombre:nn,foto:"freefire.svg",desc:"Nuevo juego"};S.juegos.push(dest);}
 if(!dest)dest=S.juegos[0];
 if(!dest)return "Primero crea un juego. Ej: Agrega el juego Blood Strike";
 let nom=o.replace(/(?:al|en el)\s+juego\s+.+$/i,"").replace(/\b(agrega|agregar|añade|añadir|anade|crea|crear|pon|poner|nuevo|nueva|producto)\b/gi,"");
@@ -502,14 +527,14 @@ nom=nom.replace(new RegExp(dest.nombre,"gi"),"").replace(/\bprecio\b|\bcup\b|\ba
 const idx=nom.lastIndexOf(String(precio));if(idx>=0)nom=nom.slice(0,idx)+nom.slice(idx+String(precio).length);
 nom=nom.replace(/\s+/g," ").trim();if(!nom)nom="Nuevo producto";nom=cap(nom);
 const cat=/membres/.test(t)?"Membresía":/pase|pass/.test(t)?"Pase":"Diamantes";
-S.productos.push({n:nom,p:precio,d:"Producto de "+dest.nombre,dl:"",cat,foto:"diamantes.jpg",tag:"🔥 NUEVO",viejo:0,juego:dest.nombre});
+S.productos.push({n:nom,p:precio,d:"Producto de "+dest.nombre,dl:"",cat,foto:"diamantes.svg",tag:"🔥 NUEVO",viejo:0,juego:dest.nombre});
 refrescar();return `Listo ✅ Agregué <b>${esc(nom)}</b> a <b>${fmt(precio)} CUP</b> en <b>${esc(dest.nombre)}</b>.`;
 }
 let nombre=o.replace(/^\s*(?:agrega|agregar|añade|añadir|anade|crea|crear|pon|poner|nuevo|nueva)\s+(?:el\s+|un\s+|una\s+)?(?:nuevo\s+)?(?:juego\s+)?/i,"").split(/\s+con\s+/i)[0].trim();
 if(nombre.length<2)return "¿Qué juego agrego? Ej: Agrega el juego Blood Strike";
 nombre=nombre.toUpperCase();
 if(S.juegos.some(j=>j.nombre===nombre))return `Ya existe <b>${esc(nombre)}</b>. Dime qué producto le pongo, Ej: 100 Oro 1200`;
-S.juegos.push({nombre,foto:"freefire.jpg",desc:"Nuevo juego - Agrega productos"});
+S.juegos.push({nombre,foto:"freefire.svg",desc:"Nuevo juego - Agrega productos"});
 refrescar();return `Listo ✅ Creé la carpeta <b>${esc(nombre)}</b>. Ahora dime qué productos lleva, Ej: 100 Oro 1200 al juego ${esc(nombre)}`;
 }
 

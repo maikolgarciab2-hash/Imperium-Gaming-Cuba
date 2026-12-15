@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" rx="36" fill="#073b3a"/>
+<circle cx="620" cy="250" r="190" fill="#25d366" opacity=".22"/>
+<path d="M270 350l80-210 50 80 50-80 80 210H270z" fill="#ffd700"/>
+<text x="400" y="405" text-anchor="middle" fill="#fff" font-family="Arial" font-weight="bold" font-size="56">SEMANAL</text>
+</svg>
